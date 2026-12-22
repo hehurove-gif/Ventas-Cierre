@@ -16,3 +16,7 @@ Este proyecto busca ayudar a emprendedores, equipos comerciales y desarrolladore
 ## Alcance
 
 El alcance y las tecnologías utilizadas se ampliarán a medida que evolucione el proyecto.
+
+---
+
+Developed by [Hetor](https://hetor.dev)
